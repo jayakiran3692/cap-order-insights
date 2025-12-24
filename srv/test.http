@@ -1,0 +1,538 @@
+### GET
+GET http://localhost:4004/odata/v4/request/RequestHeaders
+Accept: application/json
+
+
+
+### POST 5-1
+POST http://localhost:4004/odata/v4/request/RequestHeaders
+Content-Type: application/json
+
+{
+  "requestName": "REQ-5-1",
+  "requestType": "LOAD",
+  "priority": 1,
+  "items": [
+    { "itemName": "Item-1", "itemCategory": "CAT-A", "quantity": 1, "payloadSizeKB": 5 }
+  ]
+}
+
+### POST 5-2
+POST http://localhost:4004/odata/v4/request/RequestHeaders
+Content-Type: application/json
+
+{
+  "requestName": "REQ-5-2",
+  "requestType": "LOAD",
+  "priority": 1,
+  "items": [
+    { "itemName": "Item-1", "itemCategory": "CAT-A", "quantity": 1, "payloadSizeKB": 5 }
+  ]
+}
+
+### POST 5-3
+POST http://localhost:4004/odata/v4/request/RequestHeaders
+Content-Type: application/json
+
+{
+  "requestName": "REQ-5-3",
+  "requestType": "LOAD",
+  "priority": 1,
+  "items": [
+    { "itemName": "Item-1", "itemCategory": "CAT-A", "quantity": 1, "payloadSizeKB": 5 }
+  ]
+}
+
+### POST 5-4
+POST http://localhost:4004/odata/v4/request/RequestHeaders
+Content-Type: application/json
+
+{
+  "requestName": "REQ-5-4",
+  "requestType": "LOAD",
+  "priority": 1,
+  "items": [
+    { "itemName": "Item-1", "itemCategory": "CAT-A", "quantity": 1, "payloadSizeKB": 5 }
+  ]
+}
+
+### POST 5-5
+POST http://localhost:4004/odata/v4/request/RequestHeaders
+Content-Type: application/json
+
+{
+  "requestName": "REQ-5-5",
+  "requestType": "LOAD",
+  "priority": 1,
+  "items": [
+    { "itemName": "Item-1", "itemCategory": "CAT-A", "quantity": 1, "payloadSizeKB": 5 }
+  ]
+}
+
+
+
+### GET
+GET http://localhost:4004/odata/v4/request/RequestHeaders?$count=true
+Accept: application/json
+
+
+
+### POST 10-1
+POST http://localhost:4004/odata/v4/request/RequestHeaders
+Content-Type: application/json
+
+{
+  "requestName": "REQ-10-1",
+  "requestType": "LOAD",
+  "priority": 1,
+  "items": [
+    { "itemName": "Item-1", "itemCategory": "CAT-B", "quantity": 1, "payloadSizeKB": 5 }
+  ]
+}
+
+### POST 10-2
+POST http://localhost:4004/odata/v4/request/RequestHeaders
+Content-Type: application/json
+
+{
+  "requestName": "REQ-10-2",
+  "requestType": "LOAD",
+  "priority": 1,
+  "items": [
+    { "itemName": "Item-1", "itemCategory": "CAT-B", "quantity": 1, "payloadSizeKB": 5 }
+  ]
+}
+
+### POST 10-3
+POST http://localhost:4004/odata/v4/request/RequestHeaders
+Content-Type: application/json
+
+{
+  "requestName": "REQ-10-3",
+  "requestType": "LOAD",
+  "priority": 1,
+  "items": [
+    { "itemName": "Item-1", "itemCategory": "CAT-B", "quantity": 1, "payloadSizeKB": 5 }
+  ]
+}
+
+### POST 10-4
+POST http://localhost:4004/odata/v4/request/RequestHeaders
+Content-Type: application/json
+
+{
+  "requestName": "REQ-10-4",
+  "requestType": "LOAD",
+  "priority": 1,
+  "items": [
+    { "itemName": "Item-1", "itemCategory": "CAT-B", "quantity": 1, "payloadSizeKB": 5 }
+  ]
+}
+
+### POST 10-5
+POST http://localhost:4004/odata/v4/request/RequestHeaders
+Content-Type: application/json
+
+{
+  "requestName": "REQ-10-5",
+  "requestType": "LOAD",
+  "priority": 1,
+  "items": [
+    { "itemName": "Item-1", "itemCategory": "CAT-B", "quantity": 1, "payloadSizeKB": 5 }
+  ]
+}
+
+### POST 10-6
+POST http://localhost:4004/odata/v4/request/RequestHeaders
+Content-Type: application/json
+
+{
+  "requestName": "REQ-10-6",
+  "requestType": "LOAD",
+  "priority": 1,
+  "items": [
+    { "itemName": "Item-1", "itemCategory": "CAT-B", "quantity": 1, "payloadSizeKB": 5 }
+  ]
+}
+
+### POST 10-7
+POST http://localhost:4004/odata/v4/request/RequestHeaders
+Content-Type: application/json
+
+{
+  "requestName": "REQ-10-7",
+  "requestType": "LOAD",
+  "priority": 1,
+  "items": [
+    { "itemName": "Item-1", "itemCategory": "CAT-B", "quantity": 1, "payloadSizeKB": 5 }
+  ]
+}
+
+### POST 10-8
+POST http://localhost:4004/odata/v4/request/RequestHeaders
+Content-Type: application/json
+
+{
+  "requestName": "REQ-10-8",
+  "requestType": "LOAD",
+  "priority": 1,
+  "items": [
+    { "itemName": "Item-1", "itemCategory": "CAT-B", "quantity": 1, "payloadSizeKB": 5 }
+  ]
+}
+
+### POST 10-9
+POST http://localhost:4004/odata/v4/request/RequestHeaders
+Content-Type: application/json
+
+{
+  "requestName": "REQ-10-9",
+  "requestType": "LOAD",
+  "priority": 1,
+  "items": [
+    { "itemName": "Item-1", "itemCategory": "CAT-B", "quantity": 1, "payloadSizeKB": 5 }
+  ]
+}
+
+### POST 10-10
+POST http://localhost:4004/odata/v4/request/RequestHeaders
+Content-Type: application/json
+
+{
+  "requestName": "REQ-10-10",
+  "requestType": "LOAD",
+  "priority": 1,
+  "items": [
+    { "itemName": "Item-1", "itemCategory": "CAT-B", "quantity": 1, "payloadSizeKB": 5 }
+  ]
+}
+
+### GET
+GET http://localhost:4004/odata/v4/request/RequestHeaders?$count=true
+Accept: application/json
+
+
+### POST 25-1
+POST http://localhost:4004/odata/v4/request/RequestHeaders
+Content-Type: application/json
+
+{
+  "requestName": "REQ-25-1",
+  "requestType": "LOAD",
+  "priority": 1,
+  "items": [
+    { "itemName": "Item-1", "itemCategory": "CAT-C", "quantity": 1, "payloadSizeKB": 5 }
+  ]
+}
+
+### POST 25-2
+POST http://localhost:4004/odata/v4/request/RequestHeaders
+Content-Type: application/json
+
+{
+  "requestName": "REQ-25-2",
+  "requestType": "LOAD",
+  "priority": 1,
+  "items": [
+    { "itemName": "Item-1", "itemCategory": "CAT-C", "quantity": 1, "payloadSizeKB": 5 }
+  ]
+}
+
+### POST 25-3
+POST http://localhost:4004/odata/v4/request/RequestHeaders
+Content-Type: application/json
+
+{
+  "requestName": "REQ-25-3",
+  "requestType": "LOAD",
+  "priority": 1,
+  "items": [
+    { "itemName": "Item-1", "itemCategory": "CAT-C", "quantity": 1, "payloadSizeKB": 5 }
+  ]
+}
+
+### POST 25-4
+POST http://localhost:4004/odata/v4/request/RequestHeaders
+Content-Type: application/json
+
+{
+  "requestName": "REQ-25-4",
+  "requestType": "LOAD",
+  "priority": 1,
+  "items": [
+    { "itemName": "Item-1", "itemCategory": "CAT-C", "quantity": 1, "payloadSizeKB": 5 }
+  ]
+}
+
+### POST 25-5
+POST http://localhost:4004/odata/v4/request/RequestHeaders
+Content-Type: application/json
+
+{
+  "requestName": "REQ-25-5",
+  "requestType": "LOAD",
+  "priority": 1,
+  "items": [
+    { "itemName": "Item-1", "itemCategory": "CAT-C", "quantity": 1, "payloadSizeKB": 5 }
+  ]
+}
+
+### POST 25-6
+POST http://localhost:4004/odata/v4/request/RequestHeaders
+Content-Type: application/json
+
+{
+  "requestName": "REQ-25-6",
+  "requestType": "LOAD",
+  "priority": 1,
+  "items": [
+    { "itemName": "Item-1", "itemCategory": "CAT-C", "quantity": 1, "payloadSizeKB": 5 }
+  ]
+}
+
+### POST 25-7
+POST http://localhost:4004/odata/v4/request/RequestHeaders
+Content-Type: application/json
+
+{
+  "requestName": "REQ-25-7",
+  "requestType": "LOAD",
+  "priority": 1,
+  "items": [
+    { "itemName": "Item-1", "itemCategory": "CAT-C", "quantity": 1, "payloadSizeKB": 5 }
+  ]
+}
+
+### POST 25-8
+POST http://localhost:4004/odata/v4/request/RequestHeaders
+Content-Type: application/json
+
+{
+  "requestName": "REQ-25-8",
+  "requestType": "LOAD",
+  "priority": 1,
+  "items": [
+    { "itemName": "Item-1", "itemCategory": "CAT-C", "quantity": 1, "payloadSizeKB": 5 }
+  ]
+}
+
+### POST 25-9
+POST http://localhost:4004/odata/v4/request/RequestHeaders
+Content-Type: application/json
+
+{
+  "requestName": "REQ-25-9",
+  "requestType": "LOAD",
+  "priority": 1,
+  "items": [
+    { "itemName": "Item-1", "itemCategory": "CAT-C", "quantity": 1, "payloadSizeKB": 5 }
+  ]
+}
+
+### POST 25-10
+POST http://localhost:4004/odata/v4/request/RequestHeaders
+Content-Type: application/json
+
+{
+  "requestName": "REQ-25-10",
+  "requestType": "LOAD",
+  "priority": 1,
+  "items": [
+    { "itemName": "Item-1", "itemCategory": "CAT-C", "quantity": 1, "payloadSizeKB": 5 }
+  ]
+}
+
+### POST 25-11
+POST http://localhost:4004/odata/v4/request/RequestHeaders
+Content-Type: application/json
+
+{
+  "requestName": "REQ-25-11",
+  "requestType": "LOAD",
+  "priority": 1,
+  "items": [
+    { "itemName": "Item-1", "itemCategory": "CAT-C", "quantity": 1, "payloadSizeKB": 5 }
+  ]
+}
+
+### POST 25-12
+POST http://localhost:4004/odata/v4/request/RequestHeaders
+Content-Type: application/json
+
+{
+  "requestName": "REQ-25-12",
+  "requestType": "LOAD",
+  "priority": 1,
+  "items": [
+    { "itemName": "Item-1", "itemCategory": "CAT-C", "quantity": 1, "payloadSizeKB": 5 }
+  ]
+}
+
+### POST 25-13
+POST http://localhost:4004/odata/v4/request/RequestHeaders
+Content-Type: application/json
+
+{
+  "requestName": "REQ-25-13",
+  "requestType": "LOAD",
+  "priority": 1,
+  "items": [
+    { "itemName": "Item-1", "itemCategory": "CAT-C", "quantity": 1, "payloadSizeKB": 5 }
+  ]
+}
+
+### POST 25-14
+POST http://localhost:4004/odata/v4/request/RequestHeaders
+Content-Type: application/json
+
+{
+  "requestName": "REQ-25-14",
+  "requestType": "LOAD",
+  "priority": 1,
+  "items": [
+    { "itemName": "Item-1", "itemCategory": "CAT-C", "quantity": 1, "payloadSizeKB": 5 }
+  ]
+}
+
+### POST 25-15
+POST http://localhost:4004/odata/v4/request/RequestHeaders
+Content-Type: application/json
+
+{
+  "requestName": "REQ-25-15",
+  "requestType": "LOAD",
+  "priority": 1,
+  "items": [
+    { "itemName": "Item-1", "itemCategory": "CAT-C", "quantity": 1, "payloadSizeKB": 5 }
+  ]
+}
+
+### POST 25-16
+POST http://localhost:4004/odata/v4/request/RequestHeaders
+Content-Type: application/json
+
+{
+  "requestName": "REQ-25-16",
+  "requestType": "LOAD",
+  "priority": 1,
+  "items": [
+    { "itemName": "Item-1", "itemCategory": "CAT-C", "quantity": 1, "payloadSizeKB": 5 }
+  ]
+}
+
+### POST 25-17
+POST http://localhost:4004/odata/v4/request/RequestHeaders
+Content-Type: application/json
+
+{
+  "requestName": "REQ-25-17",
+  "requestType": "LOAD",
+  "priority": 1,
+  "items": [
+    { "itemName": "Item-1", "itemCategory": "CAT-C", "quantity": 1, "payloadSizeKB": 5 }
+  ]
+}
+
+### POST 25-18
+POST http://localhost:4004/odata/v4/request/RequestHeaders
+Content-Type: application/json
+
+{
+  "requestName": "REQ-25-18",
+  "requestType": "LOAD",
+  "priority": 1,
+  "items": [
+    { "itemName": "Item-1", "itemCategory": "CAT-C", "quantity": 1, "payloadSizeKB": 5 }
+  ]
+}
+
+### POST 25-19
+POST http://localhost:4004/odata/v4/request/RequestHeaders
+Content-Type: application/json
+
+{
+  "requestName": "REQ-25-19",
+  "requestType": "LOAD",
+  "priority": 1,
+  "items": [
+    { "itemName": "Item-1", "itemCategory": "CAT-C", "quantity": 1, "payloadSizeKB": 5 }
+  ]
+}
+
+### POST 25-20
+POST http://localhost:4004/odata/v4/request/RequestHeaders
+Content-Type: application/json
+
+{
+  "requestName": "REQ-25-20",
+  "requestType": "LOAD",
+  "priority": 1,
+  "items": [
+    { "itemName": "Item-1", "itemCategory": "CAT-C", "quantity": 1, "payloadSizeKB": 5 }
+  ]
+}
+
+### POST 25-21
+POST http://localhost:4004/odata/v4/request/RequestHeaders
+Content-Type: application/json
+
+{
+  "requestName": "REQ-25-21",
+  "requestType": "LOAD",
+  "priority": 1,
+  "items": [
+    { "itemName": "Item-1", "itemCategory": "CAT-C", "quantity": 1, "payloadSizeKB": 5 }
+  ]
+}
+
+### POST 25-22
+POST http://localhost:4004/odata/v4/request/RequestHeaders
+Content-Type: application/json
+
+{
+  "requestName": "REQ-25-22",
+  "requestType": "LOAD",
+  "priority": 1,
+  "items": [
+    { "itemName": "Item-1", "itemCategory": "CAT-C", "quantity": 1, "payloadSizeKB": 5 }
+  ]
+}
+
+### POST 25-23
+POST http://localhost:4004/odata/v4/request/RequestHeaders
+Content-Type: application/json
+
+{
+  "requestName": "REQ-25-23",
+  "requestType": "LOAD",
+  "priority": 1,
+  "items": [
+    { "itemName": "Item-1", "itemCategory": "CAT-C", "quantity": 1, "payloadSizeKB": 5 }
+  ]
+}
+
+### POST 25-24
+POST http://localhost:4004/odata/v4/request/RequestHeaders
+Content-Type: application/json
+
+{
+  "requestName": "REQ-25-24",
+  "requestType": "LOAD",
+  "priority": 1,
+  "items": [
+    { "itemName": "Item-1", "itemCategory": "CAT-C", "quantity": 1, "payloadSizeKB": 5 }
+  ]
+}
+
+### POST 25-25
+POST http://localhost:4004/odata/v4/request/RequestHeaders
+Content-Type: application/json
+
+{
+  "requestName": "REQ-25-25",
+  "requestType": "LOAD",
+  "priority": 1,
+  "items": [
+    { "itemName": "Item-1", "itemCategory": "CAT-C", "quantity": 1, "payloadSizeKB": 5 }
+  ]
+}

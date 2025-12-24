@@ -1,0 +1,53 @@
+{
+  "name": "cap-order-insights",
+  "version": "1.0.0",
+  "description": "A simple CAP project.",
+  "dependencies": {
+    "@cap-js/hana": "^2",
+    "@sap/cds": "^9",
+    "@sap/xssec": "^4",
+    "express": "^4"
+  },
+  "devDependencies": {
+    "@cap-js/sqlite": "^2",
+    "@sap/cds-dk": "^9",
+    "cds-plugin-ui5": "^0.13.0"
+  },
+  "scripts": {
+    "start": "cds-serve",
+    "watch-postman": "cds watch --open postman.postman/index.html?sap-ui-xx-viewCache=false --livereload false"
+  },
+  "private": true,
+  "workspaces": [
+    "app/*"
+  ],
+  "sapux": [
+    "app/postman"
+  ],
+  "cds": {
+    "requires": {
+      "auth": {
+        "kind": "xsuaa"
+      },
+      "[production]": {
+        "auth": "xsuaa"
+      }
+    }
+  },
+  "xsuaa": {
+    "users": {
+      "admin": {
+        "password": "admin",
+        "roles": [
+          "ADMIN"
+        ]
+      },
+      "viewer": {
+        "password": "viewer",
+        "roles": [
+          "VIEWER"
+        ]
+      }
+    }
+  }
+}

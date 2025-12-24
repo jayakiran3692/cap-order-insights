@@ -1,0 +1,39 @@
+{
+  "xsappname": "capm-app",
+  "tenant-mode": "dedicated",
+  "scopes": [
+    {
+      "name": "$XSAPPNAME.Admin",
+      "description": "Administrator access"
+    },
+    {
+      "name": "$XSAPPNAME.Viewer",
+      "description": "Read-only access"
+    },
+    {
+      "name": "$XSAPPNAME.VIEWER",
+      "description": "VIEWER"
+    },
+    {
+      "name": "$XSAPPNAME.ADMIN",
+      "description": "ADMIN"
+    }
+  ],
+  "role-templates": [
+    {
+      "name": "ADMIN",
+      "description": "Administrator",
+      "scope-references": [
+        "$XSAPPNAME.Admin"
+      ]
+    },
+    {
+      "name": "VIEWER",
+      "description": "Viewer",
+      "scope-references": [
+        "$XSAPPNAME.Viewer"
+      ]
+    }
+  ],
+  "attributes": []
+}
